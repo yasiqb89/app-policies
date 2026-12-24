@@ -6,6 +6,7 @@ GitHub Pages. The apps' own code lives in separate private repositories.
 | App | Privacy | Support |
 | --- | --- | --- |
 | Seven | https://yasiqb89.github.io/app-policies/seven/privacy.html | https://yasiqb89.github.io/app-policies/seven/support.html |
+| Mind the Drip | https://yasiqb89.github.io/app-policies/mindthedrip/privacy.html | |
 
 Contact: yas.appdesk@gmail.com
 
